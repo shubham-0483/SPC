@@ -1,0 +1,27 @@
+// 6. Print an inverted pyramid
+// Expected Output:
+// * * * * * * * * *
+//   * * * * * * *
+//     * * * * *
+//       * * *
+//         *
+
+
+#include <stdio.h>
+
+int main(){
+    for(int i = 5; i>= 1; i--){
+        for(int j = 1; j<=5-i; j++){
+            printf(" ");
+        }
+
+        for(int j = 1; j <= 2*i - i; j++){
+            printf("* ");
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+
+}
